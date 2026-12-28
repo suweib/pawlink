@@ -1,0 +1,25 @@
+{
+  "appid": "touristappid",
+  "projectname": "pawlink",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "enhance": true
+  },
+  "packOptions": {
+    "ignore": [
+      {
+        "value": "dev",
+        "type": "folder"
+      },
+      {
+        "value": "README.md",
+        "type": "file"
+      }
+    ]
+  }
+}

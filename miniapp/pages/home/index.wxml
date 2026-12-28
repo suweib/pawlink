@@ -1,0 +1,21 @@
+<view class="wrap">
+  <view class="hero">
+    <view class="title">今天怎么安排？</view>
+    <view class="sub">为毛孩子找个好帮手</view>
+    <navigator class="cta" url="/pages/publish/index">＋ 发布任务</navigator>
+    <image src="/assets/friends.png"/>
+  </view>
+  <view class="grid">
+    <navigator wx:for="{{categories}}" wx:key="name" url="/pages/shops/index?category={{item.icon}}">
+      <image src="/assets/{{item.icon}}.png"/>{{item.name}}
+    </navigator>
+  </view>
+  <view class="head">我的宠物</view>
+  <view class="group">
+    <navigator class="row" url="/pages/pets/index">
+      <image src="/assets/cat.png"/><view class="grow">豆包<view class="sub">猫咪 · 查看档案</view></view><text class="arrow">›</text>
+    </navigator>
+  </view>
+  <view class="head">发现更多</view>
+  <include src="../../lib/links.wxml"/>
+</view>

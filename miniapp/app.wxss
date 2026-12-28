@@ -1,0 +1,26 @@
+page{background:#f4f8f6;color:#123f3c;font:29rpx/1.55 -apple-system,"PingFang SC",sans-serif}
+view,button,navigator{box-sizing:border-box}
+.wrap{padding:24rpx 32rpx 64rpx}
+.title{font-size:46rpx;font-weight:750;letter-spacing:1rpx}
+.sub{color:#56726e;font-size:25rpx}
+.hero{background:#ffcf4a;position:relative;overflow:hidden;border-radius:36rpx;padding:42rpx 32rpx;min-height:330rpx}
+.hero image{width:330rpx;height:178rpx;position:absolute;right:0;bottom:0}
+.hero .sub{color:#33493b;margin:8rpx 0 36rpx}
+.cta{display:inline-block;padding:17rpx 34rpx;border-radius:60rpx;background:#07534d;color:white;font-weight:600}
+.group{background:white;padding:0 28rpx;border-radius:26rpx;margin:20rpx 0}
+.row{display:flex;align-items:center;gap:20rpx;padding:28rpx 0;border-bottom:1rpx solid #edf3f0}
+.row:last-child{border:0}
+.row image{width:60rpx;height:60rpx}
+.grow{flex:1}
+.arrow{font-size:42rpx;color:#8ba29b}
+.head{font-size:34rpx;font-weight:bold;margin:42rpx 0 14rpx}
+.grid{display:flex;justify-content:space-around;margin:34rpx 0}
+.grid navigator{text-align:center;font-size:26rpx}
+.grid image{display:block;width:84rpx;height:84rpx;margin:0 auto 8rpx}
+.note{color:#687e79;text-align:center;font-size:23rpx;margin:52rpx 0}
+.cover{text-align:center;padding:100rpx 0}
+.cover image{display:block;width:560rpx;height:302rpx;background:#ffcf4a;border-radius:280rpx 280rpx 36rpx 36rpx;padding:86rpx 0 0;margin:0 auto 56rpx}
+.cover .cta{display:block;margin:60rpx 40rpx 0}
+.summary{background:#07534d;color:#fff;border-radius:28rpx;padding:36rpx;margin:12rpx 0 36rpx}
+.summary .sub{color:#d9efe7;margin-top:14rpx}
+.summary .title{color:#ffdb70}

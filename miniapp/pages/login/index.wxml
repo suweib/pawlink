@@ -1,0 +1,7 @@
+<view class="wrap cover">
+  <image src="/assets/friends.png"/>
+  <view class="title">爪印 Pawlink</view>
+  <view class="sub">宠物综合服务小程序</view>
+  <navigator class="cta" url="/pages/home/index" open-type="reLaunch">进入界面预览</navigator>
+  <view class="note">框架预览版 · 暂未接入微信登录</view>
+</view>

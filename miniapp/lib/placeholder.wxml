@@ -1,0 +1,11 @@
+<view class="wrap">
+  <view class="row">
+    <image src="/assets/{{icon}}.png"/>
+    <view class="title">{{title}}</view>
+  </view>
+  <view class="group">
+    <view class="row" wx:for="{{fields}}" wx:key="*this">{{item}}</view>
+  </view>
+  <include src="links.wxml"/>
+  <view class="sub">此页展示计划中的功能，暂未开放编辑和提交。</view>
+</view>

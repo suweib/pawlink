@@ -1,0 +1,8 @@
+<view class="group">
+  <navigator class="row" wx:for="{{links}}" wx:key="name" url="/pages/{{item.path}}">
+    <image src="/assets/{{item.icon}}.png"/>
+    <view class="grow">{{item.name}}<view class="sub">{{item.note}}</view></view>
+    <text class="arrow">›</text>
+  </navigator>
+</view>
+<view class="note">框架预览 · 所有内容均为示例</view>

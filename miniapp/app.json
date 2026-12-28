@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/home/index",
+    "pages/tasks/index",
+    "pages/hall/index",
+    "pages/mine/index",
+    "pages/pets/index",
+    "pages/edit/index",
+    "pages/publish/index",
+    "pages/provider/index",
+    "pages/detail/index",
+    "pages/reviews/index",
+    "pages/shops/index",
+    "pages/shop/index",
+    "pages/articles/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "爪印",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F4F8F6",
+    "backgroundColor": "#F4F8F6",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#647974",
+    "selectedColor": "#006856",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "assets/i-home.png",
+        "selectedIconPath": "assets/i-home-on.png"
+      },
+      {
+        "pagePath": "pages/tasks/index",
+        "text": "任务",
+        "iconPath": "assets/i-task.png",
+        "selectedIconPath": "assets/i-task-on.png"
+      },
+      {
+        "pagePath": "pages/hall/index",
+        "text": "大厅",
+        "iconPath": "assets/i-work.png",
+        "selectedIconPath": "assets/i-work-on.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "assets/i-me.png",
+        "selectedIconPath": "assets/i-me-on.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

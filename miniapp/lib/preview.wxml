@@ -1,0 +1,7 @@
+<view class="wrap">
+  <view class="summary">
+    <view class="title">{{title}}</view>
+    <view class="sub">{{subtitle}}</view>
+  </view>
+  <include src="links.wxml"/>
+</view>
